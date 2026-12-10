@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clients, vendors & projects · Lupine Suite User Guide</title>
+<link rel="stylesheet" href="help.css"></head>
+<body>
+<header class="top"><button id="navtoggle" aria-label="Menu">☰</button><a class="brand" href="index.html">Lupine Suite <span>User Guide</span></a>
+<a class="backapp" href="../dashboard">← Back to the application</a></header>
+<div class="layout">
+<nav class="side" id="side"><a href="index.html"><b>Start here</b><small>Overview and “I want to…” finder</small></a><a href="01-getting-started.html"><b>1. Getting around</b><small>Login, screen layout, tables, forms</small></a><a href="02-first-time-setup.html"><b>2. First-time setup</b><small>Company, GSTIN, masters, users</small></a><a href="03-clients-vendors.html" class="on"><b>3. Clients, vendors, projects</b><small>The people you trade with</small></a><a href="04-items-stock.html"><b>4. Items & stock</b><small>Products, inward stock, expiry</small></a><a href="05-selling.html"><b>5. Selling</b><small>Invoice, POS, receipts, returns, challan</small></a><a href="06-buying.html"><b>6. Buying</b><small>Purchase orders, expenses, debit notes</small></a><a href="07-leads-quotations.html"><b>7. Leads & quotations</b><small>Simple CRM</small></a><a href="08-assets.html"><b>8. Fixed assets</b><small>Register, depreciation, reports</small></a><a href="09-reports.html"><b>9. Reports & GST</b><small>Financial report, GSTR, Tax Saver</small></a><a href="10-faq.html"><b>10. FAQ & glossary</b><small>Problems, terms, who can do what</small></a></nav>
+<main class="doc">
+<h1>Clients, vendors & projects</h1>
+<p class="lead">The people you sell to and buy from. Their state and GSTIN drive the GST on every document, so get them right.</p>
+
+<div class="toc"><b>On this page</b><ul><li><a href="#clients">Clients (customers)</a></li><li><a href="#vendors">Vendors (suppliers)</a></li><li><a href="#projects">Projects (optional)</a></li></ul></div>
+<p>A <b>client</b> is someone you sell to. A <b>vendor</b> is someone you buy from. Add them <i>before</i> you make the first invoice or stock entry for them – though you can also add a missing one on the spot with the blue <i>Add Client / Add Vendor</i> link inside those forms.</p>
+
+<h2 id="clients">Clients (customers)</h2>
+<h3>Add a client</h3>
+<p>Go to <span class="menupath">Relationships <i>›</i> Clients <i>›</i> Add Client</span>.</p>
+<figure class="shot"><a href="img/client-add.png" class="zoom" title="Click to enlarge"><img src="img/client-add.png" alt="Add Client" loading="lazy"></a><figcaption><strong>Add Client</strong><ol class="legend"><li><b>Business Name</b> – the name printed on invoices.</li><li><b>Firm Type</b> – Proprietorship, Private Limited etc. (optional).</li><li><b>Industry</b> – optional; <i>Add Industry</i> creates a new one.</li><li><b>PAN</b> – optional 10-character PAN.</li><li><b>First name</b> / last name of your contact person.</li><li><b>Contact No</b> – 10-digit mobile number. It is copied onto invoices.</li><li><b>State</b> and <b>city</b> – the state decides CGST+SGST vs IGST when it matches / differs from yours.</li><li><b>Save Client</b>.</li></ol></figcaption></figure>
+<p>Also on this form: client logo, contact person’s role, email id, full address and a star rating (how good a customer they are).</p>
+<h3>Add the client’s GSTIN</h3>
+<p>A client’s <b>GSTIN is not typed on this form</b>. It is stored separately because one customer can have several GST registrations (one per state).</p>
+<ol class="steps"><li>Open <span class="menupath">Relationships <i>›</i> Clients <i>›</i> Manage Clients</span>.</li><li>Click the green <b>+</b> at the start of the client’s row.</li><li>Press the blue <b>Manage details</b> button.</li><li>Press <span class="btnname">Add GSTIN</span>, enter the GSTIN, choose the state (its first two digits must match) and the billing address, and save.</li></ol><figure class="shot"><a href="img/client-row-actions.png" class="zoom" title="Click to enlarge"><img src="img/client-row-actions.png" alt="Open the row to reach Manage details" loading="lazy"></a><figcaption><strong>Open the row to reach Manage details</strong><ol class="legend"><li><b>Manage details</b> – the client’s GSTINs.</li><li><b>Edit</b>.</li><li><b>Delete</b> (admin only).</li><li>The <b>+</b> that opens the row.</li></ol></figcaption></figure><figure class="shot"><a href="img/client-gstin-manage.png" class="zoom" title="Click to enlarge"><img src="img/client-gstin-manage.png" alt="A client’s GSTIN list" loading="lazy"></a><figcaption><strong>A client’s GSTIN list</strong></figcaption></figure>
+<div class="note tip"><b>Tip:</b> If your customer is a consumer without GST (B2C), you do not need a GSTIN for them – just the state. On the invoice choose the state in <i>Client Billing state</i>.</div><div class="note warn"><b>Careful:</b> Always check the GSTIN against the customer’s own invoice. A wrong state or GSTIN gives the wrong tax split (and an error in your GSTR-1).</div>
+<h3>Find, edit, export</h3>
+<p><span class="menupath">Relationships <i>›</i> Clients <i>›</i> Manage Clients</span> lists every client. Search by name or city, press <span class="btnname">Export Clients</span> for an Excel copy. Edit and delete are for admins only. A client with invoices cannot be sensibly deleted – keep them.</p>
+
+<h2 id="vendors">Vendors (suppliers)</h2>
+<p>Go to <span class="menupath">Relationships <i>›</i> Vendors <i>›</i> Add Vendor</span>.</p>
+<figure class="shot"><a href="img/vendor-add.png" class="zoom" title="Click to enlarge"><img src="img/vendor-add.png" alt="Add Vendor" loading="lazy"></a><figcaption><strong>Add Vendor</strong><ol class="legend"><li><b>Vendor Name</b>.</li><li><b>Vendor Services</b> – what they supply (pick or <i>Add Service</i>).</li><li><b>Udyam number</b> and <b>MSME type</b> – fill in for micro and small suppliers. The <a href="09-reports.html#tax-saver">Tax Saver</a> uses it to remind you to pay them within 45 days.</li><li><b>PAN</b>.</li><li><b>State</b> and city.</li><li><b>Contact No</b>, email, role and address of your contact person.</li><li><b>Vendor Bank Details</b> – bank name, IFSC, account holder, account number (typed twice to avoid mistakes) and a cancelled cheque image. Required.</li></ol></figcaption></figure>
+<p>Like clients, a vendor’s <b>GSTIN</b> is added afterwards from the row’s <b>Manage details</b> button in <span class="menupath">Relationships <i>›</i> Vendors <i>›</i> Manage Vendors</span>. Documents (e.g. agreements) can be attached there too.</p>
+<figure class="shot"><a href="img/vendor-manage.png" class="zoom" title="Click to enlarge"><img src="img/vendor-manage.png" alt="Manage Vendors" loading="lazy"></a><figcaption><strong>Manage Vendors</strong><ol class="legend"><li><b>Add Vendor</b>.</li><li><b>Action</b> – edit, delete, manage details (admin for edit/delete).</li></ol></figcaption></figure>
+
+<h2 id="projects">Projects (optional)</h2>
+<p>If you do work for a client in separate jobs (“Website redesign”, “Shop fit-out”), you can create a <b>project</b> and then pick it on invoices so you can later filter all invoices of that project. If you do not need it, ignore Projects completely.</p>
+<p>Go to <span class="menupath">Projects <i>›</i> Add Project</span> (admin only). Everyone can then choose the project on an invoice (<i>Client Project</i> dropdown) and filter by it on Manage Invoices.</p>
+<figure class="shot"><a href="img/project-add.png" class="zoom" title="Click to enlarge"><img src="img/project-add.png" alt="Add Project" loading="lazy"></a><figcaption><strong>Add Project</strong><ol class="legend"><li><b>Select Client</b> – who the project is for.</li><li><b>Project Name</b>.</li><li>Optional description.</li><li><b>Save Project</b>.</li></ol></figcaption></figure>
+<p>Next: <a href="04-items-stock.html">Items &amp; stock</a>.</p>
+
+<div class="pager"><a class="pn" href="02-first-time-setup.html">← 2. First-time setup</a><a class="pn" href="04-items-stock.html">4. Items & stock →</a></div>
+<p class="foot">Screenshots are taken from the demo company “Sunrise Trading Company”. Red numbered markers match the numbered list under each screenshot. Click any screenshot to enlarge it.</p>
+</main></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="help.js"></script>
+</body></html>

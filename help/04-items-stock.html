@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Items & stock · Lupine Suite User Guide</title>
+<link rel="stylesheet" href="help.css"></head>
+<body>
+<header class="top"><button id="navtoggle" aria-label="Menu">☰</button><a class="brand" href="index.html">Lupine Suite <span>User Guide</span></a>
+<a class="backapp" href="../dashboard">← Back to the application</a></header>
+<div class="layout">
+<nav class="side" id="side"><a href="index.html"><b>Start here</b><small>Overview and “I want to…” finder</small></a><a href="01-getting-started.html"><b>1. Getting around</b><small>Login, screen layout, tables, forms</small></a><a href="02-first-time-setup.html"><b>2. First-time setup</b><small>Company, GSTIN, masters, users</small></a><a href="03-clients-vendors.html"><b>3. Clients, vendors, projects</b><small>The people you trade with</small></a><a href="04-items-stock.html" class="on"><b>4. Items & stock</b><small>Products, inward stock, expiry</small></a><a href="05-selling.html"><b>5. Selling</b><small>Invoice, POS, receipts, returns, challan</small></a><a href="06-buying.html"><b>6. Buying</b><small>Purchase orders, expenses, debit notes</small></a><a href="07-leads-quotations.html"><b>7. Leads & quotations</b><small>Simple CRM</small></a><a href="08-assets.html"><b>8. Fixed assets</b><small>Register, depreciation, reports</small></a><a href="09-reports.html"><b>9. Reports & GST</b><small>Financial report, GSTR, Tax Saver</small></a><a href="10-faq.html"><b>10. FAQ & glossary</b><small>Problems, terms, who can do what</small></a></nav>
+<main class="doc">
+<h1>Items & stock</h1>
+<p class="lead">What you sell, and how stock moves in and out. Get this right and your stock figures stay correct on their own.</p>
+
+<div class="toc"><b>On this page</b><ul><li><a href="#item">Items (products and services)</a></li><li><a href="#import">Importing many items from Excel</a></li><li><a href="#stock">Adding stock (purchases)</a></li><li><a href="#history">Stock history</a></li><li><a href="#reports">Stock reports</a></li><li><a href="#expiry">Expiring and perishing stock</a></li></ul></div>
+
+<h2 id="item">Items (products and services)</h2>
+<p>An <b>item</b> is anything you put on an invoice: a product you stock (“Wireless Mouse”) or a service you charge for (“Annual Maintenance”). The item remembers its price, HSN/SAC code and GST rate so you never retype them.</p>
+<p>Go to <span class="menupath">Items <i>›</i> Add Item</span>.</p>
+<figure class="shot"><a href="img/item-add.png" class="zoom" title="Click to enlarge"><img src="img/item-add.png" alt="Add Item" loading="lazy"></a><figcaption><strong>Add Item</strong><ol class="legend"><li><b>Item</b> – the name. Names must be unique.</li><li><b>Buying Price</b> – what you pay (before tax). Optional.</li><li><b>Selling Price</b> – what you charge (before tax). This is pre-filled on invoices.</li><li><b>Type</b> – <b>Good</b> = physical product, <b>stock is tracked</b>. <b>Service</b> = no stock.</li><li><b>HSN / SAC code</b> – HSN for goods, SAC for services. Required: it is printed on invoices and used in GSTR-1.</li><li><b>Barcode</b> – optional; lets you scan items at billing.</li><li><b>Item Category</b> – for grouping and reports.</li><li><b>Unit of Measurement</b> – pcs, kg, box…</li><li><b>GST Rate (%)</b> – one rate: 0, 0.25, 3, 5, 12, 18, 28 or 40. See below.</li><li><b>Cess Rate (%)</b> – only for cess goods (tobacco, aerated drinks, pan masala). Leave blank otherwise.</li><li><b>Save</b>.</li></ol></figcaption></figure>
+<div class="note info"><b>Good to know:</b> <b>One GST rate per item.</b> You enter the total rate (say 18). On every invoice the software splits it correctly: 9% CGST + 9% SGST for a customer in your own state, or 18% IGST for another state, or CGST + UTGST for certain union territories. You never type CGST/SGST yourself.</div><div class="note warn"><b>Careful:</b> Selling price is <b>before tax</b>. If you sell at a tax-inclusive price, divide it by 1 + GST rate (e.g. ₹118 ÷ 1.18 = ₹100) before entering.</div>
+<h3>Manage items</h3>
+<p><span class="menupath">Items <i>›</i> Manage Items</span>. The <b>Taxes</b> column shows each item’s GST (and cess) rate.</p>
+<figure class="shot"><a href="img/item-manage.png" class="zoom" title="Click to enlarge"><img src="img/item-manage.png" alt="Manage Items" loading="lazy"></a><figcaption><strong>Manage Items</strong><ol class="legend"><li><b>Add Item</b>.</li><li><b>Import Items</b> – upload many items from Excel (next section).</li><li><b>Type</b> – Good or Service.</li><li><b>Taxes</b> – e.g. <code>GST:18.00%</code>.</li><li><b>Action</b> – edit / delete (admin only). The current stock quantity is shown in the item dropdown on invoices, e.g. “Wireless Mouse (56 In Stock)”.</li></ol></figcaption></figure>
+
+<h3>Item categories</h3>
+<p><span class="menupath">Items <i>›</i> Item Categories <i>›</i> Manage Categories</span> / <span class="menupath">Add Category</span>. A category is just a name. Edit or delete from the list.</p>
+<figure class="shot"><a href="img/category-manage.png" class="zoom" title="Click to enlarge"><img src="img/category-manage.png" alt="Manage Item Categories" loading="lazy"></a><figcaption><strong>Manage Item Categories</strong><ol class="legend"><li>Add a category.</li><li>Edit / delete.</li></ol></figcaption></figure>
+
+<h2 id="import">Importing many items from Excel</h2>
+<p>Starting with hundreds of products? On Manage Items press <span class="btnname">Import Items</span>, download the sample file, fill it, and upload it. <a href="../assets/samples/item-import-sample.xlsx">Download the item import sample (.xlsx)</a>.</p>
+<ul><li>Keep the column headings exactly as in the sample.</li>
+<li>GST can be given as <code>18</code> or <code>GST:18</code>.</li>
+<li>Try 5 rows first to check the result, then upload the rest.</li></ul>
+
+<h2 id="stock">Adding stock (purchases)</h2>
+<p>Stock goes <b>down automatically</b> when you sell. It goes <b>up</b> when you record a purchase here (or when a credit note takes goods back). Use this screen each time goods arrive from a vendor.</p>
+<p>Go to <span class="menupath">Inventory <i>›</i> Add Stock</span>.</p>
+<figure class="shot"><a href="img/stock-add.png" class="zoom" title="Click to enlarge"><img src="img/stock-add.png" alt="Add Stock" loading="lazy"></a><figcaption><strong>Add Stock</strong><ol class="legend"><li><b>Your GSTIN</b> – which of your registrations received the goods.</li><li><b>Vendor</b> – who supplied them (<i>Add Vendor</i> if new), then the vendor’s GSTIN and billing state.</li><li><b>Invoice No</b> – the vendor’s bill number.</li><li><b>Item (Goods)</b> – only physical items are listed. HSN and price fill in automatically.</li><li><b>Qty</b> – quantity received.</li><li><b>Batch No</b> – required, and it cannot repeat for the same item from the same vendor. Use the vendor’s batch / lot number, or invent one (e.g. <code>B-2026-12-01</code>).</li><li><b>Expiry Date</b> – for goods that expire (food, medicine). Leave blank otherwise. Manufacturing date is also available.</li><li><b>Start Expiry Reminder From</b> – the date from which weekly reminders are emailed.</li><li><b>Add</b> – saves the stock entry. Taxes on the purchase (On Buying / RCM) are entered in the Taxes box.</li></ol></figcaption></figure>
+<ol class="steps"><li>Choose your GSTIN, the vendor and type the vendor’s invoice number.</li><li>Select the item, enter the quantity, batch number and (if it expires) the expiry date.</li><li>Check the <b>Taxes</b> box: enter the GST rate shown on the vendor’s bill (type <b>On Buying</b> for normal purchases; <b>RCM</b> only for reverse-charge purchases). The software splits it into CGST + SGST or IGST from the states.</li><li>Press <span class="btnname">Add</span>. The stock quantity of the item increases immediately.</li></ol><div class="note tip"><b>Tip:</b> One batch = one line. If three batches of the same item arrived, add the stock three times with three batch numbers. This is what lets the program show you which batch expires first.</div><div class="note info"><b>Good to know:</b> If you entered the buying price, the purchase is also recorded as an expense under the head <b>Stock Purchase</b>, so you do not need to add it again in Expenses (and your GST input credit is counted once).</div>
+
+<h2 id="history">Stock history</h2>
+<p><span class="menupath">Inventory <i>›</i> Inward History</span> shows every purchase (vendor, invoice, item, qty, amount, expiry). <span class="menupath">Inventory <i>›</i> Outward History</span> shows what left through sales and returns. Use the date filter and press <span class="btnname">Filter</span>.</p>
+<figure class="shot"><a href="img/stock-inward.png" class="zoom" title="Click to enlarge"><img src="img/stock-inward.png" alt="Inward History" loading="lazy"></a><figcaption><strong>Inward History</strong><ol class="legend"><li>Pick the dates to look at.</li><li><b>Filter</b>.</li><li><b>Qty</b> bought in each batch.</li></ol></figcaption></figure>
+
+<h2 id="reports">Stock reports</h2>
+<p><span class="menupath">Inventory <i>›</i> Inward/Outward Reports</span> gives, for each item and day: opening stock, stock in, stock out and closing stock. Use it for stock checks and to explain “where did my stock go?”.</p>
+<figure class="shot"><a href="img/stock-report.png" class="zoom" title="Click to enlarge"><img src="img/stock-report.png" alt="Inward/Outward Reports" loading="lazy"></a><figcaption><strong>Inward/Outward Reports</strong><ol class="legend"><li>Choose a date range.</li><li><b>Opening Stocks</b> at the start of that day.</li><li><b>Closing Stocks</b> = opening + inward − outward.</li></ol></figcaption></figure>
+<h2 id="expiry">Expiring and perishing stock</h2>
+<p>For goods with an expiry date the program watches the calendar for you.</p>
+<table class="t"><tr><th>Menu entry</th><th>Shows</th></tr>
+<tr><td>Inventory › Expiring Stocks › <b>View expiring Stocks</b></td><td>Batches that will expire within the period you choose (7 / 15 / 30 days…). You can <b>return</b> them to the vendor.</td></tr>
+<tr><td>… › <b>Returned expiring Stocks</b></td><td>Batches you already sent back.</td></tr>
+<tr><td>Inventory › Perishable Stocks › <b>View Perishing Stocks</b></td><td>Batches about to perish.</td></tr>
+<tr><td>… › <b>View Perished Stocks</b></td><td>Batches that have perished (written off the stock automatically by a scheduled job).</td></tr></table>
+<figure class="shot"><a href="img/stock-expiring.png" class="zoom" title="Click to enlarge"><img src="img/stock-expiring.png" alt="View expiring items" loading="lazy"></a><figcaption><strong>View expiring items</strong><ol class="legend"><li>Show items expiring within this many days.</li><li>Limit to one vendor.</li><li><b>Export Expiring Items</b> to Excel.</li></ol></figcaption></figure><ol class="steps"><li>Open <b>View expiring Stocks</b>, choose the period and press <span class="btnname">Filter</span>.</li><li>For a batch you are sending back, press the red <b>Returned</b> button on its row.</li><li>Enter the units returned, return date and the vendor’s representative name and email, then <b>Save</b>. These units are taken off the stock.</li></ol><div class="note info"><b>Good to know:</b> Reminder emails go out weekly from the “Start Expiry Reminder From” date, but only if the server’s email (SMTP) is configured. Otherwise check these screens yourself or watch the red boxes on the dashboard.</div>
+<p>Next: <a href="05-selling.html">Selling</a>.</p>
+
+<div class="pager"><a class="pn" href="03-clients-vendors.html">← 3. Clients, vendors, projects</a><a class="pn" href="05-selling.html">5. Selling →</a></div>
+<p class="foot">Screenshots are taken from the demo company “Sunrise Trading Company”. Red numbered markers match the numbered list under each screenshot. Click any screenshot to enlarge it.</p>
+</main></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="help.js"></script>
+</body></html>

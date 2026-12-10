@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAQ & glossary · Lupine Suite User Guide</title>
+<link rel="stylesheet" href="help.css"></head>
+<body>
+<header class="top"><button id="navtoggle" aria-label="Menu">☰</button><a class="brand" href="index.html">Lupine Suite <span>User Guide</span></a>
+<a class="backapp" href="../dashboard">← Back to the application</a></header>
+<div class="layout">
+<nav class="side" id="side"><a href="index.html"><b>Start here</b><small>Overview and “I want to…” finder</small></a><a href="01-getting-started.html"><b>1. Getting around</b><small>Login, screen layout, tables, forms</small></a><a href="02-first-time-setup.html"><b>2. First-time setup</b><small>Company, GSTIN, masters, users</small></a><a href="03-clients-vendors.html"><b>3. Clients, vendors, projects</b><small>The people you trade with</small></a><a href="04-items-stock.html"><b>4. Items & stock</b><small>Products, inward stock, expiry</small></a><a href="05-selling.html"><b>5. Selling</b><small>Invoice, POS, receipts, returns, challan</small></a><a href="06-buying.html"><b>6. Buying</b><small>Purchase orders, expenses, debit notes</small></a><a href="07-leads-quotations.html"><b>7. Leads & quotations</b><small>Simple CRM</small></a><a href="08-assets.html"><b>8. Fixed assets</b><small>Register, depreciation, reports</small></a><a href="09-reports.html"><b>9. Reports & GST</b><small>Financial report, GSTR, Tax Saver</small></a><a href="10-faq.html" class="on"><b>10. FAQ & glossary</b><small>Problems, terms, who can do what</small></a></nav>
+<main class="doc">
+<h1>FAQ & glossary</h1>
+<p class="lead">Quick answers, who can do what, and plain-language meanings of the terms used in the program.</p>
+
+<div class="toc"><b>On this page</b><ul><li><a href="#trouble">Something does not work</a></li><li><a href="#access">Who can do what</a></li><li><a href="#undo">How do I correct a mistake?</a></li><li><a href="#glossary">Glossary</a></li></ul></div>
+
+<h2 id="trouble">Something does not work</h2>
+<details open><summary>The first dropdown on the invoice (“Your billing Address”) is empty.</summary><p>You have not added your GSTIN yet. Add it at <span class="menupath">Finance <i>›</i> Your GSTIN <i>›</i> Add GSTIN</span> – see <a href="02-first-time-setup.html#gstin">First-time setup</a>.</p></details>
+<details><summary>“This Item is out of stock.” or “Your selected qty exceeds the limit of qty in stock.”</summary><p>You are selling more goods than the stock the program holds. Record the purchase first with <a href="04-items-stock.html#stock">Add Stock</a>, or lower the quantity. Check the item’s balance in <span class="menupath">Inventory <i>›</i> Inward/Outward Reports</span>. Services have no stock limit.</p></details>
+<details><summary>“The GSTIN state code (xx) does not match the selected state (yy).”</summary><p>The first two digits of a GSTIN are the state code (27 = Maharashtra, 29 = Karnataka, 07 = Delhi…). Select the state that belongs to the GSTIN, or correct the GSTIN.</p></details>
+<details><summary>“Enter a valid 15 character GSTIN”.</summary><p>Re-type it from the registration certificate: 2 digits + 10-character PAN + 1 digit + Z + 1 check character, e.g. <code>27ABCDE1234F1Z5</code>.</p></details>
+<details><summary>“This Batch No already exists for this item and against this vendor”.</summary><p>Each stock entry needs its own batch number for the same item and vendor. Add a suffix (<code>B-001</code>, <code>B-002</code>) or use the vendor’s lot number.</p></details>
+<details><summary>I cannot delete an invoice.</summary><p>The delete button only exists while the invoice has no receipts and no credit notes. If it has payments, correct it with a <a href="05-selling.html#credit">credit note</a>.</p></details>
+<details><summary>I made a mistake on a saved invoice. Can I edit it?</summary><p>No. Saved invoices, credit notes, debit notes, expenses and challans are not editable, to keep your GST records intact. Issue a <b>credit note</b> for the wrong invoice and create a new correct one; for a wrong expense, ask an admin to delete it and add it again.</p></details>
+<details><summary>Receipt will not save.</summary><p>The amount is more than what is still outstanding, or the date is before the invoice date. Fix the amount or date.</p></details>
+<details><summary>The tax on my invoice is IGST but the customer is in my state (or the other way round).</summary><p>The software compares <b>your GSTIN’s state</b> with the <b>customer’s billing state</b> (place of supply). Check the customer’s state on the invoice and the state on your GSTIN. Fix the state on the client’s GSTIN under <span class="menupath">Relationships <i>›</i> Clients</span> → Manage details if it is wrong there.</p></details>
+<details><summary>“Sorry, But you do not have authorization to access this page”.</summary><p>Your login has Limited Access and this action is for admins. See the table below.</p></details>
+<details><summary>Mail Invoice / reminder emails / forgot-password OTP are not arriving.</summary><p>Email needs the server’s mail (SMTP) settings. Ask your administrator to configure them. Until then, download the PDF and send it yourself.</p></details>
+<details><summary>A list looks empty or has fewer columns.</summary><p>Check the filters above it and press <b>Reset</b>. On a small screen columns are hidden: click the green <b>+</b> on a row to see them.</p></details>
+<details><summary>I clicked Save twice / went Back and the page repeated.</summary><p>Check the list (e.g. Manage Invoices) before saving again. Invoices cannot be duplicated by number but stock entries and expenses can.</p></details>
+
+<h2 id="access">Who can do what</h2>
+<table class="t"><tr><th>Action</th><th>Admin (Full Access)</th><th>User (Limited Access)</th></tr>
+<tr><td>Create invoices, POS bills, receipts, challans, credit / debit notes, purchase orders</td><td>✔</td><td>✔</td></tr>
+<tr><td>Add stock, add expense, add client / vendor / item / project*</td><td>✔</td><td>✔ (*projects: admin)</td></tr>
+<tr><td>Edit or delete a client, vendor, item</td><td>✔</td><td>✘</td></tr>
+<tr><td>Delete invoices, credit notes, debit notes</td><td>✔</td><td>✔ (only when nothing depends on them)</td></tr>
+<tr><td>Delete delivery challans and expenses</td><td>✔</td><td>✘</td></tr>
+<tr><td>View the Expenses list</td><td>✔</td><td>✘</td></tr>
+<tr><td>Add / manage users, enable / disable logins</td><td>✔</td><td>✘</td></tr>
+<tr><td>Company settings, bank details, masters (UOM, industries, services, roles)</td><td>✔</td><td>✘</td></tr>
+<tr><td>Asset settings, change tax depreciation inputs</td><td>✔</td><td>✘</td></tr>
+<tr><td>Reports (financial, GSTR, Tax Saver, asset reports)</td><td>✔</td><td>✔</td></tr>
+<tr><td>Reset own password</td><td>✔</td><td>✔</td></tr></table>
+
+<h2 id="undo">How do I correct a mistake?</h2>
+<table class="t"><tr><th>I made a mistake in…</th><th>Do this</th></tr>
+<tr><td>An invoice (wrong price, quantity, client)</td><td>Credit note against it, then a new invoice. If it has no receipts or credit notes you may delete it (stock returns) and create it again.</td></tr>
+<tr><td>A receipt amount</td><td>Receipts cannot be edited or deleted on screen, so check the amount, date and mode before pressing Save. If one is wrong, ask your administrator for help.</td></tr>
+<tr><td>A stock purchase</td><td>Return the goods with a debit note and re-add the stock correctly.</td></tr>
+<tr><td>An expense</td><td>Admin deletes it from <b>View Expenses</b> and adds it again.</td></tr>
+<tr><td>An item’s GST rate or HSN</td><td>Edit the item (admin). Old invoices keep the old rate; new ones use the new rate.</td></tr>
+<tr><td>A client / vendor GSTIN</td><td>Edit it under Manage details. Old documents keep the details they were issued with.</td></tr></table>
+
+<h2 id="glossary">Glossary</h2>
+<table class="t">
+<tr><th style="width:22%">Term</th><th>Meaning</th></tr>
+<tr><td><b>GSTIN</b></td><td>15-character GST registration number. First 2 digits = state, next 10 = PAN.</td></tr>
+<tr><td><b>HSN / SAC</b></td><td>Classification code for goods (HSN) / services (SAC). Required on every invoice line.</td></tr>
+<tr><td><b>CGST + SGST</b></td><td>Central and State GST, half each, charged when you and the customer are in the <i>same state</i>.</td></tr>
+<tr><td><b>IGST</b></td><td>Integrated GST, charged when the customer is in a <i>different state</i>.</td></tr>
+<tr><td><b>UTGST</b></td><td>Union Territory GST – used instead of SGST in some union territories (e.g. Chandigarh, Ladakh).</td></tr>
+<tr><td><b>Cess</b></td><td>Extra levy on a few goods (e.g. tobacco, aerated drinks). Set on the item.</td></tr>
+<tr><td><b>Place of supply</b></td><td>The state where the sale is deemed to happen – normally the customer’s billing state.</td></tr>
+<tr><td><b>B2B / B2C</b></td><td>Sale to a GST-registered business / to a consumer. POS bills are B2C.</td></tr>
+<tr><td><b>Composition scheme</b></td><td>A simplified GST scheme for small taxpayers: pay a flat % and issue a <b>Bill of Supply</b> without charging GST.</td></tr>
+<tr><td><b>Bill of Supply</b></td><td>The document a composition dealer issues instead of a tax invoice.</td></tr>
+<tr><td><b>ITC</b></td><td>Input Tax Credit – GST you paid on purchases and expenses, which you set off against GST you collect.</td></tr>
+<tr><td><b>RCM</b></td><td>Reverse Charge Mechanism – in some purchases <i>you</i> pay the GST instead of the supplier.</td></tr>
+<tr><td><b>TDS</b></td><td>Tax Deducted at Source – a part of the payment the customer keeps and deposits with the government on your behalf.</td></tr>
+<tr><td><b>GSTR-1 / GSTR-3B</b></td><td>Monthly GST returns: details of sales (1) and the summary of tax payable (3B).</td></tr>
+<tr><td><b>Credit note</b></td><td>Document reducing a sale (customer return or correction).</td></tr>
+<tr><td><b>Debit note</b></td><td>Document reducing a purchase (return to vendor or correction).</td></tr>
+<tr><td><b>Delivery challan</b></td><td>Transport document for goods sent without billing yet. No stock change.</td></tr>
+<tr><td><b>Receipt</b></td><td>Record of a payment received against an invoice.</td></tr>
+<tr><td><b>Outstanding</b></td><td>Invoice total minus receipts (and TDS).</td></tr>
+<tr><td><b>Batch</b></td><td>A lot of the same item received together, with its own batch number and optional expiry date.</td></tr>
+<tr><td><b>UOM</b></td><td>Unit of measure: pcs, kg, box…</td></tr>
+<tr><td><b>Particular</b></td><td>A line on an invoice, i.e. an item or service being billed.</td></tr>
+<tr><td><b>Udyam / MSME</b></td><td>Registration of micro, small and medium enterprises. Payments to micro and small vendors are due within 45 days.</td></tr>
+<tr><td><b>Financial year</b></td><td>1 April to 31 March. Document numbers like <code>INV/26-27/…</code> restart each financial year.</td></tr>
+<tr><td><b>Depreciation</b></td><td>Spreading an asset’s cost over its useful life.</td></tr>
+<tr><td><b>Block of assets</b></td><td>Income-tax way of grouping assets of the same rate and depreciating them together.</td></tr>
+</table>
+<p>Need more help? Ask your company administrator, or return to the <a href="index.html">start page</a>.</p>
+
+<div class="pager"><a class="pn" href="09-reports.html">← 9. Reports & GST</a><span></span></div>
+<p class="foot">Screenshots are taken from the demo company “Sunrise Trading Company”. Red numbered markers match the numbered list under each screenshot. Click any screenshot to enlarge it.</p>
+</main></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="help.js"></script>
+</body></html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Getting around · Lupine Suite User Guide</title>
+<link rel="stylesheet" href="help.css"></head>
+<body>
+<header class="top"><button id="navtoggle" aria-label="Menu">☰</button><a class="brand" href="index.html">Lupine Suite <span>User Guide</span></a>
+<a class="backapp" href="../dashboard">← Back to the application</a></header>
+<div class="layout">
+<nav class="side" id="side"><a href="index.html"><b>Start here</b><small>Overview and “I want to…” finder</small></a><a href="01-getting-started.html" class="on"><b>1. Getting around</b><small>Login, screen layout, tables, forms</small></a><a href="02-first-time-setup.html"><b>2. First-time setup</b><small>Company, GSTIN, masters, users</small></a><a href="03-clients-vendors.html"><b>3. Clients, vendors, projects</b><small>The people you trade with</small></a><a href="04-items-stock.html"><b>4. Items & stock</b><small>Products, inward stock, expiry</small></a><a href="05-selling.html"><b>5. Selling</b><small>Invoice, POS, receipts, returns, challan</small></a><a href="06-buying.html"><b>6. Buying</b><small>Purchase orders, expenses, debit notes</small></a><a href="07-leads-quotations.html"><b>7. Leads & quotations</b><small>Simple CRM</small></a><a href="08-assets.html"><b>8. Fixed assets</b><small>Register, depreciation, reports</small></a><a href="09-reports.html"><b>9. Reports & GST</b><small>Financial report, GSTR, Tax Saver</small></a><a href="10-faq.html"><b>10. FAQ & glossary</b><small>Problems, terms, who can do what</small></a></nav>
+<main class="doc">
+<h1>Getting around</h1>
+<p class="lead">Log in, understand the menu and learn the three screen types you will meet everywhere: dashboard, lists and forms.</p>
+
+<div class="toc"><b>On this page</b><ul>
+<li><a href="#login">Logging in</a></li><li><a href="#dashboard">The dashboard</a></li><li><a href="#sidebar">The left menu</a></li>
+<li><a href="#password">Your name menu &amp; password</a></li><li><a href="#tables">Working with lists (tables)</a></li><li><a href="#forms">Working with forms</a></li><li><a href="#reminders">Reminders</a></li></ul></div>
+
+<h2 id="login">Logging in</h2>
+<p>Open the address your administrator gave you (for example <code>http://your-server/pos_single/</code>). You will see the login page.</p>
+<ol class="steps"><li>Type your <b>email id</b> and <b>password</b>.</li><li>Press <span class="btnname">LOGIN</span>. You land on the <a href="#dashboard">dashboard</a>.</li><li>Forgot your password? Use the <b>Forgot Password?</b> link under the button – you are asked for a one-time code (OTP) to set a new one.</li></ol><figure class="shot"><a href="img/login.png" class="zoom" title="Click to enlarge"><img src="img/login.png" alt="The login page" loading="lazy"></a><figcaption><strong>The login page</strong><ol class="legend"><li>Your email id (this is your user name).</li><li>Your password.</li><li>The LOGIN button.</li></ol></figcaption></figure><div class="note tip"><b>Tip:</b> There is no “organisation name” to type. Only email and password.</div><div class="note warn"><b>Careful:</b> The demo database comes with the logins <code>admin@example.com</code> and <code>user@example.com</code> (password <code>123456</code>). In a real installation, change these passwords on the first day.</div>
+
+<h2 id="dashboard">The dashboard</h2>
+<p>The dashboard is your home page (click <b>Dashboard</b> in the menu or the logo at any time). It is a summary only – you do not enter anything here.</p>
+<figure class="shot wide"><a href="img/dashboard.png" class="zoom" title="Click to enlarge"><img src="img/dashboard.png" alt="The dashboard" loading="lazy"></a><figcaption><strong>The dashboard</strong><ol class="legend"><li>The left <b>menu</b>. Everything in the program is reached from here.</li><li><b>Search…</b> box – filters the menu so you can find a screen by typing.</li><li>The <b>bell with +</b> – create a reminder for yourself.</li><li><b>Your name</b> – opens the account menu (reset password, sign out).</li><li><b>Today’s Revenue</b> – what you billed today.</li><li><b>Items</b> – how many items you have. Click “More info” to open the item list.</li><li><b>Reminders</b> – your upcoming reminders (nearest first).</li><li><b>Inward/Outward report</b> – the most recent stock movement per item: opening, in, out and closing quantity.</li><li><b>Help</b> – opens this user guide in a new tab (the same as <b>User Guide</b> in the left menu).</li></ol></figcaption></figure>
+<p>Further down the dashboard you also get <b>Items expiring / perishing</b> in the next 7, 15 or 30 days (red boxes – click <i>Return</i> or <i>View</i>), and three charts: <b>Category-wise sale</b>, <b>Received v/s Outstanding</b> and <b>Month-on-month sales growth</b>.</p>
+
+<h2 id="sidebar">The left menu</h2>
+<p>The menu is grouped by <i>what you are doing</i>. Click a group to open it; click again to close it. Groups with an arrow (›) open sub-groups. The current page is highlighted.</p>
+<figure class="shot"><a href="img/sidebar-invoice.png" class="zoom" title="Click to enlarge"><img src="img/sidebar-invoice.png" alt="The menu with Finance › Invoice opened" loading="lazy"></a><figcaption><strong>The menu with Finance › Invoice opened</strong><ol class="legend"><li><b>Finance</b> – a group (click to open).</li><li><b>Invoice</b> – a sub-group inside Finance.</li><li><b>Create</b> – the actual page. “Manage” lists existing invoices; “Settings” sets default terms.</li><li><b>Search…</b> – type e.g. “debit” and the menu shows only the matching entries.</li></ol></figcaption></figure>
+<table class="t">
+<tr><th>Menu group</th><th>What it is for</th></tr>
+<tr><td><b>Dashboard</b></td><td>Summary home page.</td></tr>
+<tr><td><b>Lead</b></td><td>Enquiries from prospective customers (a small CRM). <a href="07-leads-quotations.html">Guide 7</a>.</td></tr>
+<tr><td><b>Relationships</b></td><td><b>Users</b> (your staff logins, admin only), <b>Clients</b> (customers), <b>Vendors</b> (suppliers). <a href="03-clients-vendors.html">Guide 3</a>.</td></tr>
+<tr><td><b>Projects</b></td><td>Optional: group invoices under a client’s project. <a href="03-clients-vendors.html#projects">Guide 3</a>.</td></tr>
+<tr><td><b>Items</b></td><td>Products and services you sell, and their categories. <a href="04-items-stock.html">Guide 4</a>.</td></tr>
+<tr><td><b>Inventory</b></td><td>Stock coming in (Add Stock), movement history, expiring and perishing stock. <a href="04-items-stock.html">Guide 4</a>.</td></tr>
+<tr><td><b>Point of Sale</b></td><td>Fast counter billing. <a href="05-selling.html#pos">Guide 5</a>.</td></tr>
+<tr><td><b>Finance</b></td><td>The accounting heart: Delivery Challan, Assets, Purchase Order, Invoice, Sales Return (credit note), Expense, Purchase Return (debit note), Your GSTIN, Reports.</td></tr>
+<tr><td><b>Reminders</b></td><td>List of your reminders.</td></tr>
+<tr><td><b>User Guide</b></td><td>Opens this help in a new tab.</td></tr>
+<tr><td><b>Settings</b></td><td>Company profile and masters (admin), Reset Password. <a href="02-first-time-setup.html">Guide 2</a>.</td></tr>
+</table>
+<div class="note info"><b>Good to know:</b> You may not see every entry. Staff with <b>Limited Access</b> do not see Users, Add Project, View Expenses, Company settings or Masters. Only an <b>Admin</b> sees them. See <a href="10-faq.html#access">who can do what</a>.</div>
+
+<h2 id="password">Your name menu &amp; password</h2>
+<p>Click your name at the top right.</p>
+<figure class="shot"><a href="img/user-menu.png" class="zoom" title="Click to enlarge"><img src="img/user-menu.png" alt="The account menu" loading="lazy"></a><figcaption><strong>The account menu</strong><ol class="legend"><li>Your name and the date your login was created.</li><li><b>Reset Password</b> – change your own password (you will be asked for the old one).</li><li><b>Sign out</b> – always sign out on a shared computer.</li></ol></figcaption></figure>
+
+<h2 id="tables">Working with lists (tables)</h2>
+<p>Every “Manage …” page is a list with the same tools. Learn them once and you know all lists.</p>
+<figure class="shot"><a href="img/client-manage.png" class="zoom" title="Click to enlarge"><img src="img/client-manage.png" alt="A typical list – Manage Clients" loading="lazy"></a><figcaption><strong>A typical list – Manage Clients</strong><ol class="legend"><li><b>Add</b> button – opens the empty form to create a new record.</li><li><b>Export</b> – downloads the list as an Excel file (not on every list).</li><li><b>Search</b> – type any part of a name, number or city; the list filters instantly.</li><li>Click a <b>column heading</b> to sort A→Z / Z→A. Click again to reverse.</li><li>Star <b>ratings</b> and other columns are display only.</li></ol></figcaption></figure><ol class="steps"><li><b>Show 10 entries</b> (top-left of the table) – change to 25, 50 or 100 rows per page. Use the page numbers at the bottom-right to move between pages.</li><li>On a narrow screen, extra columns are hidden. Click the round green <b>+</b> at the start of a row to open it and see the hidden columns and the <b>Action</b> buttons.</li></ol><figure class="shot"><a href="img/client-row-actions.png" class="zoom" title="Click to enlarge"><img src="img/client-row-actions.png" alt="Row opened with the green + – the action buttons" loading="lazy"></a><figcaption><strong>Row opened with the green + – the action buttons</strong><ol class="legend"><li><b>Manage details</b> (blue) – opens the record’s sub-pages (here: the client’s GSTINs).</li><li><b>Edit</b> (orange) – change the record. Admin only for clients, vendors and items.</li><li><b>Delete</b> (red) – asks for confirmation. Admin only.</li><li>Click the <b>+</b> at the row start to open / close this panel.</li></ol></figcaption></figure>
+<h3>Filter panels on finance lists</h3>
+<p>Invoice, credit note, debit note, challan, purchase order and expense lists have a <b>Filters</b> box on top. Choose your options (GSTIN, dates, client…) and press <span class="btnname">Filter</span>; press <span class="btnname">Reset</span> to clear. The coloured tiles above the invoice filter (Total Sales, Total Received, Outstandings, Overdue) follow the filter.</p>
+
+<h2 id="forms">Working with forms</h2>
+<p>All “Add …” and “Create …” pages follow the same pattern.</p>
+<figure class="shot"><a href="img/client-add.png" class="zoom" title="Click to enlarge"><img src="img/client-add.png" alt="A typical form – Add Client" loading="lazy"></a><figcaption><strong>A typical form – Add Client</strong><ol class="legend"><li>Label with a red <b>*</b> = required. The form will not save while it is empty.</li><li>Dropdowns with a search icon let you type to find a value.</li><li>Blue link next to a label (e.g. <i>Add Industry</i>) = <b>quick add</b>: create the missing master value without leaving the page.</li><li>Selecting a state fills the list of cities.</li><li>The green <b>Save</b> button is at the bottom (or top-right) of the form.</li><li>The <b>Manage …</b> button on the top-right switches to the list page.</li></ol></figcaption></figure>
+<ul>
+<li>After you press Save, a <b>green</b> bar means success; a <b>red</b> bar or red text under a field means something needs correcting. Fix it and save again.</li>
+<li>Dates are typed as <code>YYYY-MM-DD</code> (for example <code>2026-12-11</code>) or picked from the calendar.</li>
+<li>Money amounts are in rupees with two decimals. The software rounds each line to the paisa.</li>
+<li>Do not press the browser Back button after saving – you may save twice. Use the menu instead.</li>
+</ul>
+<div class="note warn"><b>Careful:</b> If a page ever shows <b>“Sorry, But you do not have authorization to access this page”</b>, your login is Limited Access and the action needs an Admin.</div>
+
+<h2 id="reminders">Reminders</h2>
+<p>Click the <b>bell +</b> icon (top right) to leave yourself a note with a date and time – for example “File GSTR-3B for November”. Saved reminders show on the dashboard and under <b>Reminders</b> in the menu.</p>
+<figure class="shot"><a href="img/reminder-modal.png" class="zoom" title="Click to enlarge"><img src="img/reminder-modal.png" alt="Create Reminder pop-up" loading="lazy"></a><figcaption><strong>Create Reminder pop-up</strong><ol class="legend"><li>Pick the date &amp; time, write the task, press <b>Set Reminder</b>.</li></ol></figcaption></figure>
+<h2>Next</h2><p>Go on to <a href="02-first-time-setup.html">First-time setup</a> if this is a new installation, otherwise jump to the task you need from the <a href="index.html">start page</a>.</p>
+
+<div class="pager"><a class="pn" href="index.html">← Start here</a><a class="pn" href="02-first-time-setup.html">2. First-time setup →</a></div>
+<p class="foot">Screenshots are taken from the demo company “Sunrise Trading Company”. Red numbered markers match the numbered list under each screenshot. Click any screenshot to enlarge it.</p>
+</main></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="help.js"></script>
+</body></html>

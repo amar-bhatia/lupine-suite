@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First-time setup · Lupine Suite User Guide</title>
+<link rel="stylesheet" href="help.css"></head>
+<body>
+<header class="top"><button id="navtoggle" aria-label="Menu">☰</button><a class="brand" href="index.html">Lupine Suite <span>User Guide</span></a>
+<a class="backapp" href="../dashboard">← Back to the application</a></header>
+<div class="layout">
+<nav class="side" id="side"><a href="index.html"><b>Start here</b><small>Overview and “I want to…” finder</small></a><a href="01-getting-started.html"><b>1. Getting around</b><small>Login, screen layout, tables, forms</small></a><a href="02-first-time-setup.html" class="on"><b>2. First-time setup</b><small>Company, GSTIN, masters, users</small></a><a href="03-clients-vendors.html"><b>3. Clients, vendors, projects</b><small>The people you trade with</small></a><a href="04-items-stock.html"><b>4. Items & stock</b><small>Products, inward stock, expiry</small></a><a href="05-selling.html"><b>5. Selling</b><small>Invoice, POS, receipts, returns, challan</small></a><a href="06-buying.html"><b>6. Buying</b><small>Purchase orders, expenses, debit notes</small></a><a href="07-leads-quotations.html"><b>7. Leads & quotations</b><small>Simple CRM</small></a><a href="08-assets.html"><b>8. Fixed assets</b><small>Register, depreciation, reports</small></a><a href="09-reports.html"><b>9. Reports & GST</b><small>Financial report, GSTR, Tax Saver</small></a><a href="10-faq.html"><b>10. FAQ & glossary</b><small>Problems, terms, who can do what</small></a></nav>
+<main class="doc">
+<h1>First-time setup</h1>
+<p class="lead">Do these five things once, in this order, and the rest of the program just works.</p>
+
+<div class="toc"><b>Do these in this order (about 30 minutes)</b><ul>
+<li><a href="#company">1. Company profile</a></li><li><a href="#gstin">2. Your GSTIN</a></li><li><a href="#masters">3. Units, categories and other masters</a></li>
+<li><a href="#settings">4. Default terms for invoices and purchase orders</a></li><li><a href="#users">5. Users, roles and permissions</a></li></ul></div>
+<div class="note info"><b>Good to know:</b> Most of this page is for the <b>Admin</b>. If you cannot see <i>Settings › Company</i> in your menu you have Limited Access; ask your admin to do these steps.</div>
+
+<h2 id="company">1. Company profile</h2>
+<p>This is the name, address and identity printed on your documents.</p>
+<p>Go to <span class="menupath">Settings <i>›</i> Company</span>.</p>
+<figure class="shot wide"><a href="img/company-edit.png" class="zoom" title="Click to enlarge"><img src="img/company-edit.png" alt="Edit Company Details" loading="lazy"></a><figcaption><strong>Edit Company Details</strong><ol class="legend"><li><b>Company Name</b> – printed at the top of every invoice.</li><li><b>Email</b> – used as the sender / contact on documents.</li><li><b>Firm Type</b> – Proprietorship, Partnership, Private Limited etc.</li><li><b>PAN</b> – your 10-character PAN (like <code>ABCDE1234F</code>). CIN is optional and only for companies.</li><li><b>Edit banking details</b> – your bank account (and optional UPI QR code) printed on invoices under “Payment Options”.</li><li><b>Manage billing addresses</b> – extra addresses. (Your GST registrations are separate – see step 2.)</li><li><b>Update Company Details</b> saves. Also upload your <b>logo</b> and <b>signature</b> (PNG) on this page; they appear on invoices.</li></ol></figcaption></figure><div class="note tip"><b>Tip:</b> Fill in the bank details now. Without them the “Payment Options” block on the invoice shows an “Add Bank Details” button instead of your account.</div>
+
+<h2 id="gstin">2. Your GSTIN (GST registration)</h2>
+<p>Every invoice needs to know <i>which of your GST registrations</i> it is issued under. Add each GSTIN you hold (one per state).</p>
+<p>Go to <span class="menupath">Finance <i>›</i> Your GSTIN <i>›</i> Add GSTIN</span>.</p>
+<figure class="shot"><a href="img/gstin-add.png" class="zoom" title="Click to enlarge"><img src="img/gstin-add.png" alt="Add Billing Address (your GSTIN)" loading="lazy"></a><figcaption><strong>Add Billing Address (your GSTIN)</strong><ol class="legend"><li><b>GSTIN</b> – your 15-character GST number. The first two digits are the state code and must match the state you choose.</li><li><b>Select state</b> – the state of this registration. The software compares it with your customer’s state to choose CGST+SGST or IGST.</li><li><b>Composition scheme</b> – tick only if this GSTIN is under composition. Then documents are issued as a <b>Bill of Supply</b> with no GST charged.</li><li><b>Billing Address</b> – the address printed for this GSTIN.</li><li><b>Save</b>.</li></ol></figcaption></figure>
+<p>See all your registrations at <span class="menupath">Finance <i>›</i> Your GSTIN <i>›</i> Manage GSTIN</span>. You pick one of them on every invoice, POS bill, expense and stock entry.</p>
+<figure class="shot"><a href="img/gstin-manage.png" class="zoom" title="Click to enlarge"><img src="img/gstin-manage.png" alt="Manage GSTIN list" loading="lazy"></a><figcaption><strong>Manage GSTIN list</strong><ol class="legend"><li><b>Add Billing Address</b> – add another GSTIN.</li><li>Your GSTIN number.</li><li><b>Action</b> – edit or delete.</li></ol></figcaption></figure><div class="note warn"><b>Careful:</b> You cannot create an invoice until at least one GSTIN is added: the first dropdown on the invoice form would be empty.</div>
+
+<h2 id="masters">3. Units, categories and other masters</h2>
+<p>“Masters” are the small pick-lists that other forms use. They are quick to set up, and you can also add any of them later from the blue <i>Add …</i> link next to the dropdown while filling a form.</p>
+<table class="t"><tr><th>Master</th><th>Where</th><th>Used for</th></tr>
+<tr><td>Units of measure (UOM)</td><td><span class="menupath">Settings <i>›</i> Masters <i>›</i> UOM</span></td><td>pcs, kg, litre, box… on item and invoice lines</td></tr>
+<tr><td>Item categories</td><td><span class="menupath">Items <i>›</i> Item Categories</span></td><td>Grouping items; the dashboard “category-wise sale” uses it</td></tr>
+<tr><td>Industries</td><td><span class="menupath">Settings <i>›</i> Masters <i>›</i> Industries</span></td><td>Describing clients and leads</td></tr>
+<tr><td>Services</td><td><span class="menupath">Settings <i>›</i> Masters <i>›</i> Services</span></td><td>What a vendor supplies</td></tr>
+<tr><td>Roles</td><td><span class="menupath">Settings <i>›</i> Masters <i>›</i> Roles</span></td><td>Job titles of contact persons and users (Manager, Director…)</td></tr></table>
+<figure class="shot"><a href="img/uom-manage.png" class="zoom" title="Click to enlarge"><img src="img/uom-manage.png" alt="Manage UOMs" loading="lazy"></a><figcaption><strong>Manage UOMs</strong><ol class="legend"><li><b>Add UOM</b> – type a name such as “pcs” or “box” and save.</li><li><b>Action</b> – edit or delete an existing one.</li></ol></figcaption></figure><figure class="shot"><a href="img/category-add.png" class="zoom" title="Click to enlarge"><img src="img/category-add.png" alt="Add Item Category" loading="lazy"></a><figcaption><strong>Add Item Category</strong><ol class="legend"><li>Category name.</li><li><b>Save</b>.</li></ol></figcaption></figure><div class="note tip"><b>Tip:</b> Add the units you really use (pcs, kg, box, litre, hour…) and 5–10 categories. Do not over-think it; you can add more any time.</div>
+
+<h2 id="settings">4. Default terms for invoices and purchase orders</h2>
+<p>The text you write once is copied onto every new document (you can still edit it on each document).</p>
+<h3>Invoice terms &amp; conditions</h3>
+<p><span class="menupath">Finance <i>›</i> Invoice <i>›</i> Settings</span></p>
+<figure class="shot"><a href="img/invoice-settings.png" class="zoom" title="Click to enlarge"><img src="img/invoice-settings.png" alt="Invoice Settings" loading="lazy"></a><figcaption><strong>Invoice Settings</strong><ol class="legend"><li>Your standard terms (payment due date, return policy, interest on late payment, jurisdiction).</li><li><b>Save</b>.</li></ol></figcaption></figure>
+<h3>Purchase order terms</h3>
+<p><span class="menupath">Finance <i>›</i> Purchase Order <i>›</i> Settings</span> – set the default shipping terms and payment terms. See <a href="06-buying.html#po">Buying → Purchase order</a>.</p>
+
+<h2 id="users">5. Users, roles and permissions</h2>
+<p>Everyone who uses the software gets a personal login. Only an <b>Admin</b> can add users.</p>
+<p>Go to <span class="menupath">Relationships <i>›</i> Users <i>›</i> Add User</span>.</p>
+<figure class="shot"><a href="img/user-add.png" class="zoom" title="Click to enlarge"><img src="img/user-add.png" alt="Add User" loading="lazy"></a><figcaption><strong>Add User</strong><ol class="legend"><li><b>Full Name</b>.</li><li><b>Gender</b>.</li><li><b>Roles</b> – the person’s job title (Manager, Operations…). Informational only.</li><li><b>Email ID</b> – their login name. It must be unique.</li><li><b>Permission</b> – <b>Admin</b> (full access) or <b>User</b> (limited access). This is what controls what they can do.</li><li><b>Save User</b>.</li></ol></figcaption></figure>
+<p>Manage existing users at <span class="menupath">Relationships <i>›</i> Users <i>›</i> Manage Users</span>: you can edit a user or <b>Disable</b> / enable the login when someone leaves. A disabled user cannot log in but their old documents stay.</p>
+<figure class="shot"><a href="img/user-manage.png" class="zoom" title="Click to enlarge"><img src="img/user-manage.png" alt="Manage Users" loading="lazy"></a><figcaption><strong>Manage Users</strong><ol class="legend"><li><b>Add User</b> (also <b>Import Users</b> from an Excel file).</li><li><b>Status</b> – Active or Disabled. Click the red <i>Disable</i> button to switch off a login.</li><li><b>Action</b> – edit the user.</li></ol></figcaption></figure><div class="note info"><b>Good to know:</b> <b>Admin</b> vs <b>User</b>: a User can create invoices, POS bills, receipts, stock entries, expenses etc. A User cannot edit or delete clients/vendors/items, add other users, open Company settings and Masters, or view the Expenses list. Full table in the <a href="10-faq.html#access">FAQ</a>.</div>
+<h2>Setup checklist</h2>
+<ul>
+<li>☐ Company name, PAN, firm type, logo, signature saved</li>
+<li>☐ Bank details added</li>
+<li>☐ At least one GSTIN added with the right state</li>
+<li>☐ Units of measure and item categories added</li>
+<li>☐ Invoice terms &amp; conditions written</li>
+<li>☐ Staff logins created; default passwords changed</li>
+</ul>
+<p>Done? Continue with <a href="03-clients-vendors.html">Clients, vendors &amp; projects</a>.</p>
+
+<div class="pager"><a class="pn" href="01-getting-started.html">← 1. Getting around</a><a class="pn" href="03-clients-vendors.html">3. Clients, vendors, projects →</a></div>
+<p class="foot">Screenshots are taken from the demo company “Sunrise Trading Company”. Red numbered markers match the numbered list under each screenshot. Click any screenshot to enlarge it.</p>
+</main></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="help.js"></script>
+</body></html>

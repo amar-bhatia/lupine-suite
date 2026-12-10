@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buying · Lupine Suite User Guide</title>
+<link rel="stylesheet" href="help.css"></head>
+<body>
+<header class="top"><button id="navtoggle" aria-label="Menu">☰</button><a class="brand" href="index.html">Lupine Suite <span>User Guide</span></a>
+<a class="backapp" href="../dashboard">← Back to the application</a></header>
+<div class="layout">
+<nav class="side" id="side"><a href="index.html"><b>Start here</b><small>Overview and “I want to…” finder</small></a><a href="01-getting-started.html"><b>1. Getting around</b><small>Login, screen layout, tables, forms</small></a><a href="02-first-time-setup.html"><b>2. First-time setup</b><small>Company, GSTIN, masters, users</small></a><a href="03-clients-vendors.html"><b>3. Clients, vendors, projects</b><small>The people you trade with</small></a><a href="04-items-stock.html"><b>4. Items & stock</b><small>Products, inward stock, expiry</small></a><a href="05-selling.html"><b>5. Selling</b><small>Invoice, POS, receipts, returns, challan</small></a><a href="06-buying.html" class="on"><b>6. Buying</b><small>Purchase orders, expenses, debit notes</small></a><a href="07-leads-quotations.html"><b>7. Leads & quotations</b><small>Simple CRM</small></a><a href="08-assets.html"><b>8. Fixed assets</b><small>Register, depreciation, reports</small></a><a href="09-reports.html"><b>9. Reports & GST</b><small>Financial report, GSTR, Tax Saver</small></a><a href="10-faq.html"><b>10. FAQ & glossary</b><small>Problems, terms, who can do what</small></a></nav>
+<main class="doc">
+<h1>Buying</h1>
+<p class="lead">Ask vendors for goods, record what you pay, and send goods back when needed.</p>
+
+<div class="toc"><b>On this page</b><ul><li><a href="#po">Purchase order (ask a vendor for goods)</a></li><li><a href="#stock">Receiving the goods (Add Stock)</a></li><li><a href="#expense">Expenses (bills you pay)</a></li><li><a href="#debit">Returning goods to a vendor (debit note)</a></li></ul></div>
+
+<h2>How buying works</h2>
+<table class="t"><tr><th>Step</th><th>Document</th><th>What it does</th></tr>
+<tr><td>1. You ask for goods</td><td><b>Purchase order</b></td><td>A request to the vendor. No money, no stock yet.</td></tr>
+<tr><td>2. Goods arrive</td><td><b>Add Stock</b> (Inventory)</td><td>Stock goes up. Records the vendor’s bill and GST. See <a href="04-items-stock.html#stock">Items &amp; stock</a>.</td></tr>
+<tr><td>3. You pay for services / overheads</td><td><b>Expense</b></td><td>Rent, power, travel, fees… with the GST you can claim.</td></tr>
+<tr><td>4. You return goods</td><td><b>Debit note</b></td><td>Stock goes down; reduces what you owe / claim.</td></tr></table>
+
+<h2 id="po">Purchase order</h2>
+<p>Go to <span class="menupath">Finance <i>›</i> Purchase Order <i>›</i> Create</span>.</p>
+<figure class="shot"><a href="img/po-create.png" class="zoom" title="Click to enlarge"><img src="img/po-create.png" alt="Create Purchase Order" loading="lazy"></a><figcaption><strong>Create Purchase Order</strong><ol class="legend"><li><b>Select Vendor</b> (and the vendor’s GSTIN).</li><li><b>PO No</b> – leave blank to auto-generate <code>PO/26-27/00001</code>.</li><li><b>Delivery Date</b> – when you need the goods.</li><li><b>Payment Terms</b> – pre-filled from PO Settings.</li><li><b>Purchase Order Status</b> – New, Released, Received or Canceled.</li><li><b>Particular</b> and quantity – what you want. (A PO has quantities but no prices.)</li></ol></figcaption></figure>
+<p>Manage them in <span class="menupath">Finance <i>›</i> Purchase Order <i>›</i> Manage</span>. Update the status as things move: <b>New</b> (drafted) → <b>Released</b> (sent to vendor) → <b>Received</b> (goods arrived) or <b>Canceled</b>. Open the PO (details icon) to change the status with <b>Change PO Status</b> and to download the PDF for the vendor. Once a PO is Received or Canceled it is locked.</p>
+<figure class="shot"><a href="img/po-manage.png" class="zoom" title="Click to enlarge"><img src="img/po-manage.png" alt="Manage Purchase Orders" loading="lazy"></a><figcaption><strong>Manage Purchase Orders</strong><ol class="legend"><li><b>Create purchase order</b>.</li><li>Filter by <b>status</b> and delivery dates.</li><li><b>PO Status</b>.</li><li><b>Action</b> – open the PO and download the PDF.</li></ol></figcaption></figure>
+<p>Set the default shipping and payment terms once at <span class="menupath">Finance <i>›</i> Purchase Order <i>›</i> Settings</span>.</p>
+<figure class="shot"><a href="img/po-settings.png" class="zoom" title="Click to enlarge"><img src="img/po-settings.png" alt="PO settings" loading="lazy"></a><figcaption><strong>PO settings</strong><ol class="legend"><li>Default shipping terms &amp; conditions.</li><li>Default payment terms.</li><li><b>Save</b>.</li></ol></figcaption></figure><div class="note info"><b>Good to know:</b> A purchase order does <b>not</b> add stock. When the goods arrive, record them with <a href="04-items-stock.html#stock">Add Stock</a> and set the PO to Received.</div>
+
+<h2 id="stock">Receiving the goods</h2>
+<p>Use <span class="menupath">Inventory <i>›</i> Add Stock</span> – covered in <a href="04-items-stock.html#stock">Items &amp; stock</a>.</p>
+
+<h2 id="expense">Expenses (bills you pay)</h2>
+<p>Use an <b>expense</b> for anything you pay that is not stock: rent, electricity, internet, repairs, professional fees, travel. Recording the GST on it lets you claim <b>input tax credit</b> in GSTR-3B. Go to <span class="menupath">Finance <i>›</i> Expense <i>›</i> Add Expense</span>.</p>
+<figure class="shot"><a href="img/expense-add.png" class="zoom" title="Click to enlarge"><img src="img/expense-add.png" alt="Add Expense" loading="lazy"></a><figcaption><strong>Add Expense</strong><ol class="legend"><li><b>Your GSTIN</b> – which registration the bill is in the name of.</li><li><b>Vendor</b> (and their GSTIN and state) – who billed you.</li><li><b>Expense Head</b> – the category, e.g. Rent, Electricity. <i>Add Expense Heading</i> creates a new one.</li><li><b>Type</b> – <b>Good</b> or <b>Service</b>.</li><li><b>Expense Date</b>.</li><li><b>Total Expense Amount (Pre Tax)</b> – the amount <b>before</b> GST.</li><li><b>Attach Document</b> – photo or PDF of the bill (max 2 MB).</li></ol></figcaption></figure><ol class="steps"><li>Choose your GSTIN, vendor and the expense head.</li><li>Enter the date and the amount <b>before GST</b>.</li><li>In the <b>Taxes</b> box, choose <b>On Buying</b> (normal) and enter the GST rate on the bill – leave it empty if the bill has no GST. Choose <b>RCM</b> only when you pay the tax under reverse charge.</li><li>Attach the bill and <span class="btnname">Save</span>.</li></ol><div class="note warn"><b>Careful:</b> Enter the amount <b>pre-tax</b>, then the tax separately. If you enter the bill total as the amount and then add tax too, the GST is counted twice.</div>
+<p>Admins can review all expenses at <span class="menupath">Finance <i>›</i> Expense <i>›</i> View Expenses</span>, filter them by GSTIN and dates, and export to Excel.</p>
+<figure class="shot"><a href="img/expense-view.png" class="zoom" title="Click to enlarge"><img src="img/expense-view.png" alt="View Expenses (admin)" loading="lazy"></a><figcaption><strong>View Expenses (admin)</strong><ol class="legend"><li>Date range filter.</li><li><b>Filter Taxable Expense</b> – show only those carrying GST.</li><li><b>Add Expense</b>.</li><li><b>Export Excel</b>.</li><li><b>Tax Amount</b> – the GST on each bill.</li></ol></figcaption></figure>
+<h2 id="debit">Returning goods to a vendor (debit note)</h2>
+<p>A <b>debit note</b> is the mirror of a credit note: you send goods back to a vendor (damaged, wrong item, expired) or claim a price correction. The goods leave your stock. Go to <span class="menupath">Finance <i>›</i> Purchase Return <i>›</i> Debit Note <i>›</i> Create</span>.</p>
+<figure class="shot"><a href="img/debit-note-create.png" class="zoom" title="Click to enlarge"><img src="img/debit-note-create.png" alt="Create Debit Note" loading="lazy"></a><figcaption><strong>Create Debit Note</strong><ol class="legend"><li><b>Your GSTIN</b>.</li><li><b>Vendor</b> (and GSTIN / state).</li><li><b>Invoice No.</b> – the vendor’s bill you are returning against.</li><li><b>Debit Note Date</b>.</li><li><b>Payment Status</b> – Paid if the vendor has already settled it, Unpaid if not yet.</li><li><b>Remarks</b> – the reason.</li></ol></figcaption></figure>
+<p>Then add the returned <b>Particulars</b> (item, quantity, price) and the tax rows exactly as on the vendor’s bill, and Save. Goods lines reduce stock.</p>
+<figure class="shot"><a href="img/debit-note-manage.png" class="zoom" title="Click to enlarge"><img src="img/debit-note-manage.png" alt="Manage Debit Notes" loading="lazy"></a><figcaption><strong>Manage Debit Notes</strong><ol class="legend"><li><b>Create Debit Note</b>.</li><li><b>Payment Status</b>.</li><li><b>Action</b> – view details; mark the note <b>paid</b> once the vendor refunds you; download PDF; delete.</li></ol></figcaption></figure>
+<p>Next: <a href="07-leads-quotations.html">Leads &amp; quotations</a> or <a href="09-reports.html">Reports &amp; GST</a>.</p>
+
+<div class="pager"><a class="pn" href="05-selling.html">← 5. Selling</a><a class="pn" href="07-leads-quotations.html">7. Leads & quotations →</a></div>
+<p class="foot">Screenshots are taken from the demo company “Sunrise Trading Company”. Red numbered markers match the numbered list under each screenshot. Click any screenshot to enlarge it.</p>
+</main></div>
+<div id="lightbox" hidden><img alt=""></div>
+<script src="help.js"></script>
+</body></html>
