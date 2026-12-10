@@ -1,7 +1,7 @@
 # Lupine Suite – single company, India edition (POS / Finance / GST)
 
 One-company billing, POS, stock, purchases, expenses, fixed assets and GST (GSTR-1 / GSTR-3B) software for India.
-Built on CodeIgniter 4.6 (PHP) with MySQL. **AI-assisted development is supported:** the repo ships project instructions, reference docs and skills in `.claude/` so AI coding assistants (such as Claude Code) can work in it safely.
+Built on **CodeIgniter 4 (CI4)** (v4.6) in PHP with MySQL. **AI-assisted development is supported:** the repo ships project instructions, reference docs and skills in `.claude/` so AI coding assistants (such as Claude Code) can work in it safely.
 
 [![AI Assisted](https://img.shields.io/badge/AI-Assisted-blueviolet?logo=anthropic&logoColor=white)](https://claude.com/claude-code)
 
@@ -17,11 +17,11 @@ You need a web server, PHP and MySQL. Any "stack" that gives you those three wil
 
 | Part | Requirement |
 |---|---|
-| PHP | 8.1 or newer (8.3 is what the project is developed on) |
+| PHP | 8.1.* or newer (> 8.1) |
 | PHP extensions | `intl`, `mbstring`, `mysqli` (mysqlnd), `curl`, `gd`, `zip`, `xml`, `fileinfo`, `openssl` |
 | Database | MySQL 8.x (developed on 8.4). MariaDB 10.6+ should also work but is not the tested target |
 | Web server | Apache 2.4 with `mod_rewrite`, or Nginx + PHP-FPM |
-| Composer | Only if the `vendor/` folder is missing from your download |
+| Composer | **Required.** `vendor/` is git-ignored, so install [Composer](https://getcomposer.org/download/) and run `composer install` after cloning |
 | Browser | Any current Chrome, Edge or Firefox |
 
 ### Pick a stack for your operating system
@@ -48,7 +48,11 @@ Copy or clone the project into your web server's document folder **in a folder n
 | XAMPP / MAMP (macOS) | `/Applications/XAMPP/htdocs/pos_single` or `/Applications/MAMP/htdocs/pos_single` |
 | Apache on Linux | `/var/www/html/pos_single` |
 
-If `vendor/` is missing, run `composer install` in the project folder.
+The `vendor/` folder is not in the repository (it is git-ignored), so install [Composer](https://getcomposer.org/download/) and run this in the project folder before anything else:
+
+```bash
+composer install
+```
 
 The web root is the **project folder itself**: `index.php` and `.htaccess` are in the root, not in a `public/` folder. The bundled
 `.htaccess` sends every request that is not a real file to `index.php`, so Apache must allow it (`AllowOverride All`, which WAMP/XAMPP
@@ -86,9 +90,20 @@ the file is very large for phpMyAdmin, use the command line.
 
 ## 4. Configure
 
+This project is built on **CodeIgniter 4**, so configuration lives in `app/Config/*.php` and is overridden per machine by a `.env` file.
+`.env` is git-ignored (it can hold secrets), so a template, `.env.example`, is provided. Create your own copy first:
+
+```bash
+cp .env.example .env          # Windows (cmd): copy .env.example .env
+```
+
+Then edit `.env` and change **at least** the database credentials, `app.baseURL` and (optionally) the `mail.*` values below. Never commit `.env`.
+
 ### Database connection
-The defaults in `app/Config/Database.php` are host `localhost`, port `3306`, user `root`, database `pos_single`. If your MySQL user, password or port differ, override them in `.env`
-(uncomment the `database.default.*` lines) instead of editing the config file:
+**Recommended:** set the connection in `app/Config/Database.php` (the `$default` array: `hostname`, `username`, `password`, `database`, `port`).
+The defaults there are host `localhost`, port `3306`, user `root`, database `pos_single`. Change the username, password and port to match your MySQL server.
+
+Alternatively, override them in `.env` by adding these lines (values in `.env` take priority over `Database.php`):
 
 ```ini
 database.default.hostname = localhost
@@ -109,7 +124,7 @@ app.baseURL = 'http://localhost/pos_single/'
 Using a different folder name, a virtual host, or another port? Change it here (for example `http://pos.test/`). The cookie names are already
 set to `pos_single_*`, so the app does not clash with other CodeIgniter apps on the same host.
 
-`CI_ENVIRONMENT = development` shows detailed errors. Set it to `production` for a live server. `.env` holds secrets: never commit it.
+`CI_ENVIRONMENT = development` shows detailed errors. Set it to `production` for a live server. `.env` holds secrets: never commit it (commit changes to `.env.example` instead, with blank values).
 
 ### Email (optional)
 Fill the `mail.*` values in `.env` (SMTP host, port, user, password, from address) to enable "Mail Invoice", expiry reminders and the forgot-password OTP. Leave them empty and

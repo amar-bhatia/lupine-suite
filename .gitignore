@@ -126,9 +126,7 @@ nb-configuration.xml
 /.phpunit.*.cache
 
 
-app/Config/App.php
-app/Config/Database.php
-.htaccess
+
 # User uploads (kept out of git; the protective .htaccess/index.html are tracked)
 /assets/uploads/client-documents/
 /assets/uploads/cms-documents/
